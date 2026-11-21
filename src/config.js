@@ -11,15 +11,15 @@ export const heroMediaConfig = {
  poster:'/assets/maroc-villa.jpg',
  posterAlt:'Illustration d’une villa contemporaine au Maroc, façade et espaces de vie ouverts sur le jardin.',
  video:{desktop:[],mobile:[]},
- intervalMs:3675,
- fadeMs:1000,
+ intervalMs:3000,
+ fadeMs:500,
  slides:[
   {src:'/assets/hero/hero-dubai.jpeg', label:'Dubaï',
    alt:'Vue de Dubaï et de sa skyline depuis une terrasse résidentielle.',
    position:{desktop:'center 50%',mobile:'56% center'}},
-  {src:'/assets/hero/hero-marrakech1.png', label:'Marrakech',
-   alt:'Illustration d’une villa à Marrakech avec piscine.',
-   position:{desktop:'center 56%',mobile:'62% 56%'}},
+  {src:'/assets/hero/hero-maroc-villa-piscine.webp', label:'Marrakech',
+   alt:'Illustration d’une villa avec piscine et arche centrale pour l’accueil Maroc.',
+   position:{desktop:'50% 50%',mobile:'70% 50%'}},
  ],
 };
 

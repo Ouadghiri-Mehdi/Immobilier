@@ -11,7 +11,7 @@ Sources officielles consultées :
 - https://www.tigergroup.ae/ajman/community/lily-tower-ajman
 - https://www.tigergroup.ae/EventsAndNewsDetails/21275
 
-Les données du programme complet (691 logements, 34 étages résidentiels, T4 2029) ne sont pas attribuées à la seule phase 2. Le prix de départ de 360 000 AED est celui du programme : aucune des quatre typologies n’a de prix chiffré dans les sources consultées. Le sélecteur conserve donc les typologies, avec prix sur demande après sélection. Le plan général annoncé sur cinq ans n’est pas assimilé automatiquement à un plan phase 2 après livraison.
+Les données du programme complet (691 logements, 34 étages résidentiels, T4 2029) ne sont pas attribuées à la seule phase 2. La recherche tarifaire du 21 novembre 2026 complète désormais les quatre typologies avec des prix de départ indicatifs recoupés dans des grilles professionnelles. La carte utilise le minimum de ces lignes, sans montant dupliqué dans les composants. Le prix marketing global de 360 000 AED du promoteur reste une donnée distincte, sans attribution à une typologie. Sources, dates et réserves dans [lily-tower-prices.md](lily-tower-prices.md). Le plan général annoncé sur cinq ans n’est pas assimilé automatiquement à un plan phase 2 après livraison.
 
 Communication phase 2 conservée uniquement ici : ouverture annoncée « demain à 13 h », remise supplémentaire de 5 %, pendant une journée, sur un plan après livraison. Le message client est sans date absolue. Validité, dates, périmètre et conditions non confirmés ; aucune de ces mentions promotionnelles n’est affichée dans le site.
 

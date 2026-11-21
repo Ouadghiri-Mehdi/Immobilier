@@ -97,18 +97,26 @@ properties.unshift({
  description:'offers.oak.description',
  detail:'Trois chambres avec salles de bains privatives, une chambre de service, deux cuisines et deux salons composent ce bien semi-meublé, avec piscine privée, grandes terrasses et trois places de parking. Les vues annoncées à 180° portent sur Burj Khalifa et Burj Al Arab.',
 });
+// Prix de départ par typologie, recoupés le 21/11/2026 ; aucune remise appliquée.
+// Grilles professionnelles du programme, sans attribution confirmée à la phase 2.
+const lilyTowerPriceSource={
+ kind:'indicative-starting-price',scope:'programme-phase-unspecified',checkedOn:'2026-11-21',sourceUpdatedOn:'2026-10-30',datedSource:'https://offplan.ae/projects/lily-tower',
+ urls:['https://offplan.ae/projects/lily-tower','https://www.ajmancapitals.ae/projects/lily-tower','https://ezre.ae/projects/lily-tower'],
+};
+const lilyTowerTypologies=[
+ {id:'studio',label:'Studio',type:'Studio',beds:0,price:382611,priceCondition:'offers.lily.studioPayment'},
+ {id:'one-bedroom',label:'offers.lily.one',type:'Appartement',beds:1,price:558703,priceCondition:'offers.lily.apartmentPayment'},
+ {id:'two-bedroom',label:'offers.lily.two',type:'Appartement',beds:2,price:926132,priceCondition:'offers.lily.apartmentPayment'},
+ {id:'three-bedroom',label:'offers.lily.three',type:'Appartement',beds:3,price:1074613,priceCondition:'offers.lily.paymentOnRequest'},
+].map(row=>({...row,priceFrom:true,paymentTerms:row.priceCondition,priceSource:lilyTowerPriceSource}));
 properties.unshift({
  id:'lily-tower',project:'Lily Tower',title:'Lily Tower',isDemo:false,
  saleMarket:'off-plan',
  destination:'ajman',category:'achat-vente',city:'Tiger Downtown',locationLabel:'Tiger Downtown · Ajman',currency:'AED',type:'Appartement',status:'À vendre',
- price:360000,priceFrom:true,priceFromLabel:'Dès ',priceNote:'offers.lily.startingNote',featured:false,
+ price:Math.min(...lilyTowerTypologies.map(row=>row.price)),priceFrom:true,priceFromLabel:'projects.price.from',priceNote:'offers.lily.startingNote',featured:false,
  variantPricing:true,variantPresentation:true,contactVariantPrice:true,projectProgramme:true,
- variants:{columns:[],rows:[
-  {id:'studio',label:'Studio',type:'Studio',beds:0,price:null},
-  {id:'one-bedroom',label:'offers.lily.one',type:'Appartement',beds:1,price:null},
-  {id:'two-bedroom',label:'offers.lily.two',type:'Appartement',beds:2,price:null},
-  {id:'three-bedroom',label:'offers.lily.three',type:'Appartement',beds:3,price:null},
- ],note:'offers.lily.variantNote'},
+ paymentModes:[{id:'payment-plan',label:'offers.lily.paymentMode'}],defaultPaymentMode:'payment-plan',
+ variants:{columns:[],rows:lilyTowerTypologies,note:'offers.lily.variantNote'},
  photos:propertyEnrichmentMedia['lily-tower'].map(image=>image.src),
  photoMedia:propertyEnrichmentMedia['lily-tower'],photoAlts:propertyEnrichmentMedia['lily-tower'].map(image=>image.alt),
  mediaAlt:'offers.media.lily-tower.exterior',videoWithGallery:true,

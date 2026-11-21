@@ -38,7 +38,7 @@ export function HeroMedia({config=heroMediaConfig}) {
       style={{'--hero-position':slide.position.desktop, '--hero-position-mobile':slide.position.mobile,
         visibility:failed[index]?'hidden':undefined}}
       src={slide.src} alt={tr(slide.alt)} aria-hidden={displayed!==index}
-      loading="eager" fetchPriority={index===0?'high':'low'} decoding="async"
+      loading="eager" fetchPriority={index===0?'high':'auto'} decoding="async"
       onLoad={()=>{
         setLoaded(previous=>({...previous, [index]:true}));
       }} onError={()=>fail(index)}/>))}
