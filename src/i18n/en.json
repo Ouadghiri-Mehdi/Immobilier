@@ -1222,7 +1222,8 @@
   "Composition d’illustration d’intérieurs aménagés : Maroc à gauche et Dubaï à droite.": "Illustrative interior design composition: Morocco on the left and Dubai on the right.",
   "decorMorocco.title": "Interior design & decoration",
   "decorMorocco.destination": "Your project in Morocco",
-  "decorMorocco.introduction": "We design interiors that reflect you, bringing together your preferences, the way you use your space and its practical constraints. From the initial concept to decorative details, we guide you through the choices that bring your project together.",
+  "decorMorocco.introduction": "Our interior architect supports you with the layout and decoration of your home. We also help you select furniture and furnish your apartment to suit your preferences, needs and budget.",
+  "hotelAcquisition.introduction": "We support you in acquiring a hotel, aparthotel or guesthouse in Morocco, and assist you with the administrative formalities and permits required for your project.",
   "decorMorocco.design.title": "Bespoke design",
   "decorMorocco.design.text": "We create personalised spaces shaped by your taste, your lifestyle and the possibilities of the property.",
   "decorMorocco.materials.title": "Materials & colours",
@@ -1244,5 +1245,13 @@
   "decorDubai.materials.alt": "Generated illustration of stone, wood and textile samples in a neutral palette, with a glass vase.",
   "decorDubai.furniture.alt": "Generated illustration of a living and dining room with built-in storage, a sofa and a dining table, showing the furniture layout and circulation space.",
   "decorDubai.lighting.alt": "Generated illustration of a living room in the evening, with lit lamps, a pendant over the dining table and illuminated city towers outside.",
-  "decorDubai.details.alt": "Generated illustration of decorative objects on a wooden sideboard: a vase, sculpture, book and small lit lamp."
+  "decorDubai.details.alt": "Generated illustration of decorative objects on a wooden sideboard: a vase, sculpture, book and small lit lamp.",
+  "servicesPageMedia.achat-vente.maroc.alt": "Illustration of a contemporary villa with a garden, olive trees, an entrance path and a pool on the right.",
+  "servicesPageMedia.achat-vente.dubai.alt": "Illustration of a contemporary villa with a glazed facade, a pool in the foreground and a skyline in the background.",
+  "servicesPageMedia.location.maroc.alt": "Illustration of an apartment with a grey sofa on the left, a kitchen at the back and a planted balcony on the right.",
+  "servicesPageMedia.location.dubai.alt": "Illustration of an apartment with a living area on the left, a kitchen with an island on the right and views of residential towers.",
+  "servicesPageMedia.locaux-professionnels.maroc.alt": "Illustration of offices with a glazed meeting room on the right, a reception desk at the back and a planted niche.",
+  "servicesPageMedia.locaux-professionnels.dubai.alt": "Illustration of offices with workstations in the foreground, a glazed meeting room on the right and city views.",
+  "servicesPageMedia.decoration.maroc.alt": "Illustration of a dark wood bookcase with burgundy zellige niches, an olive armchair and a floor lamp.",
+  "servicesPageMedia.decoration.dubai.alt": "Illustration of a living room with a curved cream sofa, a sculptural wooden armchair, a stone table and wooden storage."
 }

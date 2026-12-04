@@ -16,18 +16,18 @@ export function ServicePhoto({media,className='',eager=false,sizes='(max-width: 
  return <Photo className={'service-media-image '+className} src={media.src} srcSet={media.srcSet} sizes={media.srcSet?sizes:undefined} width={media.width} height={media.height} alt={tr(media.alt)} style={style} fallbackSrc={null} eager={eager}/>;
 }
 
-export function ServiceVisual({service,destination='maroc',paired=false,framing='default'}){
- const composition=paired?serviceCompositions[service.slug]:null;
+export function ServiceVisual({service,destination='maroc',paired=false,framing='default',mediaOverride}){
+ const composition=paired&&!mediaOverride?serviceCompositions[service.slug]:null;
  if(composition)return <div className="service-visual service-visual--composition" style={{'--composition-ratio':`${composition.width} / ${composition.height}`}}>
   <ServicePhoto media={composition} sizes="(max-width: 980px) 90vw, 45vw"/>
   <div className="service-composition-labels"><span>{tr('Maroc')}</span><span>{tr('Dubaï')}</span></div>
  </div>;
- const media=serviceMedia[service.slug]||{};
+ const media=mediaOverride||serviceMedia[service.slug]||{};
  const countries=paired?['maroc','dubai']:[destination];
  const entries=countries.filter(country=>media[country]).map(country=>[country,media[country]]);
  return <div className={'service-visual'+(entries.length>1?' service-visual--pair':'')}>
   {entries.map(([country,item])=><figure key={country}>
-   <ServicePhoto media={item} framing={framing} sizes={entries.length>1?'(max-width: 480px) 45vw, (max-width: 760px) 23vw, 25vw':undefined}/>
+   <ServicePhoto media={item} framing={framing} sizes={mediaOverride?'(max-width: 980px) 101vw, 48vw':entries.length>1?'(max-width: 480px) 45vw, (max-width: 760px) 23vw, 25vw':undefined}/>
    <figcaption><span>{tr(country==='maroc'?'Maroc':'Dubaï')}</span></figcaption>
   </figure>)}
  </div>;

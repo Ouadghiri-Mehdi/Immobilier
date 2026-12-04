@@ -14,7 +14,7 @@ export function HotelAcquisitionPage({tabs}){
  return <>
   <section className="catalogue-intro section">
    <Breadcrumb items={[{label:'Maroc',to:destPath('maroc')},{label:service.title}]}/>
-   <div className="catalogue-title"><div><Eyebrow>{tr('MAROC')} / {service.number}</Eyebrow><h1>{tr(service.title)}</h1></div><p>{tr(service.description)}</p></div>
+   <div className="catalogue-title"><div><Eyebrow>{tr('MAROC')} / {service.number}</Eyebrow><h1>{tr(service.title)}</h1></div><p>{tr('hotelAcquisition.introduction')}</p></div>
    {tabs}
   </section>
   <div className="hotel-acquisition-media"><ServiceVisual service={service} destination="maroc"/></div>

@@ -1222,7 +1222,8 @@
   "Composition d’illustration d’intérieurs aménagés : Maroc à gauche et Dubaï à droite.": "Composition d’illustration d’intérieurs aménagés : Maroc à gauche et Dubaï à droite.",
   "decorMorocco.title": "Décoration & aménagement intérieur",
   "decorMorocco.destination": "Votre projet au Maroc",
-  "decorMorocco.introduction": "Nous concevons des intérieurs qui vous ressemblent, en associant vos envies aux usages et aux contraintes de votre espace. De la conception aux détails décoratifs, nous vous accompagnons dans les choix qui donnent une cohérence à votre projet.",
+  "decorMorocco.introduction": "Notre architecte d’intérieur vous accompagne dans l’aménagement et la décoration de votre intérieur. Nous vous accompagnons également dans le choix du mobilier et l’ameublement de votre appartement, selon vos envies, vos besoins et votre budget.",
+  "hotelAcquisition.introduction": "Nous vous accompagnons dans votre projet d’acquisition d’un hôtel, d’un appart’hôtel ou d’une maison d’hôtes au Maroc, ainsi que dans les démarches liées aux formalités administratives et aux autorisations nécessaires à votre projet.",
   "decorMorocco.design.title": "Conception sur mesure",
   "decorMorocco.design.text": "Nous imaginons des espaces personnalisés, pensés selon vos goûts, votre mode de vie et les possibilités du lieu.",
   "decorMorocco.materials.title": "Matières & couleurs",
@@ -1244,5 +1245,13 @@
   "decorDubai.materials.alt": "Illustration générée d’échantillons de pierre, de bois et de textiles dans une palette de tons neutres, avec un vase en verre.",
   "decorDubai.furniture.alt": "Illustration générée d’un séjour avec rangements intégrés, canapé et table à manger, montrant l’organisation du mobilier et les circulations.",
   "decorDubai.lighting.alt": "Illustration générée d’un séjour en soirée, avec lampes allumées, suspension au-dessus de la table et vue sur des tours éclairées.",
-  "decorDubai.details.alt": "Illustration générée d’objets décoratifs sur un meuble en bois : vase, sculpture, livre et petite lampe allumée."
+  "decorDubai.details.alt": "Illustration générée d’objets décoratifs sur un meuble en bois : vase, sculpture, livre et petite lampe allumée.",
+  "servicesPageMedia.achat-vente.maroc.alt": "Illustration d’une villa contemporaine avec jardin, oliviers, chemin d’accès et piscine à droite.",
+  "servicesPageMedia.achat-vente.dubai.alt": "Illustration d’une villa contemporaine à façade vitrée, avec piscine au premier plan et skyline à l’arrière-plan.",
+  "servicesPageMedia.location.maroc.alt": "Illustration d’un appartement avec canapé gris à gauche, cuisine au fond et balcon végétalisé à droite.",
+  "servicesPageMedia.location.dubai.alt": "Illustration d’un appartement avec salon à gauche, cuisine avec îlot à droite et vue sur des tours résidentielles.",
+  "servicesPageMedia.locaux-professionnels.maroc.alt": "Illustration de bureaux avec salle de réunion vitrée à droite, accueil au fond et niche végétale.",
+  "servicesPageMedia.locaux-professionnels.dubai.alt": "Illustration de bureaux avec postes de travail au premier plan, salle de réunion vitrée à droite et vue urbaine.",
+  "servicesPageMedia.decoration.maroc.alt": "Illustration d’une bibliothèque en bois foncé avec niches en zellige bordeaux, fauteuil olive et lampadaire.",
+  "servicesPageMedia.decoration.dubai.alt": "Illustration d’un salon avec canapé écru arrondi, fauteuil sculptural en bois, table en pierre et rangements en bois."
 }

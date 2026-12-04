@@ -1,0 +1,118 @@
+{
+  "achat-vente": {
+    "aspectRatio": "1024 / 765",
+    "media": {
+      "maroc": {
+        "src": "/assets/services/editorial/services-achat-vente-maroc.webp",
+        "srcSet": "/assets/services/editorial/services-achat-vente-maroc-480.webp 480w, /assets/services/editorial/services-achat-vente-maroc-768.webp 768w, /assets/services/editorial/services-achat-vente-maroc.webp 1264w",
+        "width": 1264,
+        "height": 848,
+        "alt": "servicesPageMedia.achat-vente.maroc.alt",
+        "kind": "illustration",
+        "position": {
+          "desktop": "58% 52%",
+          "mobile": "60% 52%"
+        }
+      },
+      "dubai": {
+        "src": "/assets/services/editorial/services-achat-vente-dubai.webp",
+        "srcSet": "/assets/services/editorial/services-achat-vente-dubai-480.webp 480w, /assets/services/editorial/services-achat-vente-dubai-768.webp 768w, /assets/services/editorial/services-achat-vente-dubai.webp 1264w",
+        "width": 1264,
+        "height": 848,
+        "alt": "servicesPageMedia.achat-vente.dubai.alt",
+        "kind": "illustration",
+        "position": {
+          "desktop": "48% 52%",
+          "mobile": "50% 52%"
+        }
+      }
+    }
+  },
+  "location": {
+    "aspectRatio": "1024 / 765",
+    "media": {
+      "maroc": {
+        "src": "/assets/services/editorial/services-location-maroc.webp",
+        "srcSet": "/assets/services/editorial/services-location-maroc-480.webp 480w, /assets/services/editorial/services-location-maroc-768.webp 768w, /assets/services/editorial/services-location-maroc.webp 1264w",
+        "width": 1264,
+        "height": 848,
+        "alt": "servicesPageMedia.location.maroc.alt",
+        "kind": "illustration",
+        "position": {
+          "desktop": "44% 54%",
+          "mobile": "46% 54%"
+        }
+      },
+      "dubai": {
+        "src": "/assets/services/editorial/services-location-dubai.webp",
+        "srcSet": "/assets/services/editorial/services-location-dubai-480.webp 480w, /assets/services/editorial/services-location-dubai-768.webp 768w, /assets/services/editorial/services-location-dubai.webp 1264w",
+        "width": 1264,
+        "height": 848,
+        "alt": "servicesPageMedia.location.dubai.alt",
+        "kind": "illustration",
+        "position": {
+          "desktop": "57% 52%",
+          "mobile": "58% 52%"
+        }
+      }
+    }
+  },
+  "locaux-professionnels": {
+    "aspectRatio": "1024 / 765",
+    "media": {
+      "maroc": {
+        "src": "/assets/services/editorial/services-locaux-professionnels-maroc.webp",
+        "srcSet": "/assets/services/editorial/services-locaux-professionnels-maroc-480.webp 480w, /assets/services/editorial/services-locaux-professionnels-maroc-768.webp 768w, /assets/services/editorial/services-locaux-professionnels-maroc.webp 1264w",
+        "width": 1264,
+        "height": 848,
+        "alt": "servicesPageMedia.locaux-professionnels.maroc.alt",
+        "kind": "illustration",
+        "position": {
+          "desktop": "66% 52%",
+          "mobile": "68% 52%"
+        }
+      },
+      "dubai": {
+        "src": "/assets/services/editorial/services-locaux-professionnels-dubai.webp",
+        "srcSet": "/assets/services/editorial/services-locaux-professionnels-dubai-480.webp 480w, /assets/services/editorial/services-locaux-professionnels-dubai-768.webp 768w, /assets/services/editorial/services-locaux-professionnels-dubai.webp 1264w",
+        "width": 1264,
+        "height": 848,
+        "alt": "servicesPageMedia.locaux-professionnels.dubai.alt",
+        "kind": "illustration",
+        "position": {
+          "desktop": "59% 52%",
+          "mobile": "61% 52%"
+        }
+      }
+    }
+  },
+  "decoration": {
+    "aspectRatio": "1024 / 765",
+    "media": {
+      "maroc": {
+        "src": "/assets/services/editorial/services-decoration-maroc.webp",
+        "srcSet": "/assets/services/editorial/services-decoration-maroc-480.webp 480w, /assets/services/editorial/services-decoration-maroc-768.webp 768w, /assets/services/editorial/services-decoration-maroc.webp 1264w",
+        "width": 1264,
+        "height": 848,
+        "alt": "servicesPageMedia.decoration.maroc.alt",
+        "kind": "illustration",
+        "position": {
+          "desktop": "72% 52%",
+          "mobile": "72% 52%"
+        }
+      },
+      "dubai": {
+        "src": "/assets/services/editorial/services-decoration-dubai.webp",
+        "srcSet": "/assets/services/editorial/services-decoration-dubai-480.webp 480w, /assets/services/editorial/services-decoration-dubai-768.webp 768w, /assets/services/editorial/services-decoration-dubai.webp 1264w",
+        "width": 1264,
+        "height": 848,
+        "alt": "servicesPageMedia.decoration.dubai.alt",
+        "kind": "illustration",
+        "position": {
+          "desktop": "42% 54%",
+          "mobile": "44% 54%"
+        }
+      }
+    }
+  }
+}

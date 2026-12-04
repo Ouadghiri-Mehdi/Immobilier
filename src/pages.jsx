@@ -17,6 +17,7 @@ import {HomeLayout} from './components/home';
 import {PropertyFactsheet} from './components/PropertyFactsheet';
 import {PropertyVariants} from './components/PropertyVariants';
 import {ServiceVisual,ServicePhoto} from './components/ServiceVisual';
+import servicesPageMedia from './services-page-media.json' with {type:'json'};
 import {serviceMedia,inspirationMedia} from './service-media';
 import {DecorationServicePage} from './components/MoroccoDecorationPage';
 import {HotelAcquisitionPage,RetiredProperty,RetiredFavorites} from './components/HotelAcquisition';
@@ -62,7 +63,7 @@ function ServicesPage({params}){
    }}>{tr(service.title)}<ArrowUpRight size={15}/></Link>))}</nav>
   </section>
   <section className="services-editorial section services-page-editorial">{tr(categories.map((baseService,index)=>{const service={...baseService,...servicesPageContent[baseService.slug]};return <Reveal as="article" key={service.slug} className={'service-editorial '+(index%2?'reverse':'')}>
-   <div className="service-editorial-image" id={'service-'+service.slug}><ServiceVisual service={service} paired={service.slug!=="hotels-appartements"} framing="editorial"/><span>{tr(service.number)}</span></div>
+   <div className="service-editorial-image" id={'service-'+service.slug} style={servicesPageMedia[service.slug]?{aspectRatio:servicesPageMedia[service.slug].aspectRatio}:undefined}><ServiceVisual service={service} paired={service.slug!=="hotels-appartements"} framing="editorial" mediaOverride={servicesPageMedia[service.slug]?.media}/><span>{tr(service.number)}</span></div>
    <div className="service-copy"><Eyebrow>{tr("LE SERVICE / ")}{tr(service.number)}</Eyebrow><h2>{tr(service.title)}</h2><p>{tr(service.description)}</p>
     <ServiceDetails service={service} variant="editorial"/>
     <div className="service-destination-links">{categoriesForDestination("dubai").some(c=>c.slug===service.slug)&&<Link to={categoryPath('dubai',service.slug)}>{tr("Explorer à Dubaï ")}<ArrowUpRight size={17}/></Link>}<Link to={categoryPath('maroc',service.slug)}>{tr("Explorer au Maroc ")}<ArrowUpRight size={17}/></Link></div>
