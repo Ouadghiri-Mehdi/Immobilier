@@ -144,20 +144,37 @@ properties.unshift({
  detail:'Les surfaces annoncées vont de 1 321 à 3 186 sq. ft., soit environ 123 à 296 m², pour des prix de 2 850 000 à 7 300 000 AED selon l’unité. La livraison est prévue en Shell & Core : des espaces bruts à aménager. Ces fourchettes décrivent le programme, sans attribuer un prix ou une surface identique à chaque bureau.',
  features:['Promoteur annoncé : BEYOND','Classification annoncée : Grade A','Rez-de-chaussée + 6 étages','Programme de 272 bureaux','Shell & Core — espaces bruts à aménager','Achat de plusieurs unités et combinaisons d’étages entiers possibles, sous réserve de confirmation auprès de l’agence'],
 });
+const dlrcCommercialCover={
+ src:'/assets/properties/dlrc-commercial/celesto-4-commercial-tarrad-1920.webp',
+ srcSet:'/assets/properties/dlrc-commercial/celesto-4-commercial-tarrad-640.webp 640w, /assets/properties/dlrc-commercial/celesto-4-commercial-tarrad-1280.webp 1280w, /assets/properties/dlrc-commercial/celesto-4-commercial-tarrad-1920.webp 1920w',
+ width:1920,height:1072,alt:'dlrcCommercial.mediaAlt',kind:'render',
+ cardPosition:'50% 50%',cardPositionMobile:'50% 50%',position:'50% 50%',
+};
+const dlrcCommercialMedia=[dlrcCommercialCover,{
+ src:'/assets/properties/dlrc-commercial/celesto-4-commercial-exterior-night-1920.webp',
+ srcSet:'/assets/properties/dlrc-commercial/celesto-4-commercial-exterior-night-640.webp 640w, /assets/properties/dlrc-commercial/celesto-4-commercial-exterior-night-1280.webp 1280w, /assets/properties/dlrc-commercial/celesto-4-commercial-exterior-night-1920.webp 1920w',
+ width:1920,height:2567,alt:'dlrcCommercial.media.exteriorNight',kind:'render',position:'50% 90%',
+},{
+ src:'/assets/properties/celesto-4/exterior-661.webp',
+ srcSet:'/assets/properties/celesto-4/exterior-480.webp 480w, /assets/properties/celesto-4/exterior-661.webp 661w',
+ width:661,height:1048,alt:'dlrcCommercial.media.podiumEntrance',kind:'render',position:'50% 100%',
+}];
 properties.unshift({
- id:'dlrc-commercial',title:'Bureaux et commerces à DLRC',isDemo:false,
+ id:'dlrc-commercial',title:'Bureaux et commerces à DLRC',project:'Celesto Tower 4',developer:'Tarrad Development',isDemo:false,
  destination:'dubai',category:'locaux-professionnels',status:'À vendre',type:'Bureaux et commerces',
  city:'DLRC',locationLabel:'DLRC · Dubaï',currency:'AED',price:1446000,priceFrom:true,featured:false,
- photos:[],
+ photos:dlrcCommercialMedia.map(media=>media.src),photoMedia:dlrcCommercialMedia,photoAlts:dlrcCommercialMedia.map(media=>media.alt),mediaAlt:dlrcCommercialCover.alt,
+ mediaNote:false,cardPriceInline:true,
  contactViaWhatsApp:true,
  availability:'Disponibilité sur demande',
  offerTypes:[
   {type:'Bureaux',areaFrom:83,areaSqFtFrom:896,price:1446000,features:['Vue sur la skyline']},
-  {type:'Commerces',areaFrom:68,areaSqFtFrom:732,price:1804774},
+  {type:'Commerces',areaFrom:68,areaSqFtFrom:732,price:1804774,features:['dlrcCommercial.retail.feature']},
  ],
  pricingNote:'Prix et disponibilité à confirmer auprès de l’agence.',
- description:'Découvrez une offre de bureaux et de commerces à vendre à DLRC, Dubaï. L’agence peut vous renseigner sur les unités proposées selon votre activité et votre budget.',
- detail:'Les surfaces minimales et les prix de départ sont annoncés séparément pour les bureaux et les commerces. Ils ne correspondent pas nécessairement à la même unité.',
+ description:'dlrcCommercial.description',
+ detail:'dlrcCommercial.detail',
+ features:['dlrcCommercial.feature.developer','dlrcCommercial.feature.mixedUse'],
 });
 properties.unshift({
  id:'dubai-islands-2-bedroom',title:'Appartement meublé de 2 chambres à Dubai Islands',isDemo:false,

@@ -220,5 +220,13 @@
  "nov18.media.celesto-4.pool-lounge":"Celesto 4 — rendu : espace collectif autour de la piscine du programme",
  "nov18.mondrian.videoLabel":"Vidéo de présentation Mondrian fournie pour l’offre studios",
  "catalogue.uae.name":"ÉMIRATS ARABES UNIS",
- "catalogue.uae.label":"aux Émirats arabes unis"
+ "catalogue.uae.label":"aux Émirats arabes unis",
+ "dlrcCommercial.mediaAlt":"Rendu officiel du podium commercial de Celesto Tower 4 par Tarrad Development, à DLRC.",
+ "dlrcCommercial.media.exteriorNight":"Rendu officiel de Celesto Tower 4 et de son socle commercial à la tombée du jour.",
+ "dlrcCommercial.media.podiumEntrance":"Rendu officiel de la façade de Celesto Tower 4, avec le podium commercial et ses accès.",
+ "dlrcCommercial.description":"Nous vous proposons des bureaux et des commerces à vendre au sein de Celesto Tower 4, à Dubai Land Residence Complex. Nous vous accompagnons dans le choix d’un espace adapté à votre activité et à votre budget.",
+ "dlrcCommercial.detail":"Les surfaces et les prix de départ ci-dessous sont propres à chaque catégorie ; ils ne désignent pas nécessairement la même unité. Contactez-nous pour connaître les disponibilités et les conditions de paiement de l’espace qui vous intéresse.",
+ "dlrcCommercial.retail.feature":"Podium commercial du programme avec des façades vitrées en pied d’immeuble",
+ "dlrcCommercial.feature.developer":"Promoteur : Tarrad Development",
+ "dlrcCommercial.feature.mixedUse":"Programme mixte réunissant bureaux, commerces et résidences"
 }

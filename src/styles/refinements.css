@@ -795,3 +795,9 @@ h1, h2, h3 { overflow-wrap: break-word; }
  .filters { grid-template-columns: minmax(0, 1fr); }
  .enquiry-panel { padding: 20px; }
 }
+
+/* Keep the DLRC card starting price in one naturally wrapping block. */
+.property-card .property-price-content--inline { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .3em; }
+.property-card .property-price-content--inline > .price-prefix { margin: 0; }
+.property-card .property-price-content--inline > .price-conditions,
+.property-card .property-price-content--inline > .rental-rate-note { flex-basis: 100%; }
