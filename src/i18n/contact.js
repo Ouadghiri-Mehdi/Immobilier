@@ -1,5 +1,5 @@
 import {tr} from './index.js';
-import {variantPriceMessage} from '../domain.js';
+import {variantPriceMessage,selectedTypologyLabel} from '../domain.js';
 import {propertyURL} from '../routing.js';
 import {propertyLocationName} from '../property-locations.js';
 import {siteConfig} from '../config.js';
@@ -16,7 +16,7 @@ export function resaleEnquiryMailto(email=siteConfig.email){
 
 export function propertyEnquiryMessage(property){
  const message=property.reference?tr('Bonjour Sarouty Properties, je souhaite des informations sur {title} (réf. {reference}).\nFiche : {link}',{title:tr(property.title),reference:property.reference,link:propertyURL(property)}):tr('Bonjour Sarouty Properties, je souhaite des informations sur {project}.\nFiche : {link}',{project:property.project||tr(property.title),link:propertyURL(property)});
- return message+(property.projectProgramme?'\n'+tr('projects.enquiry.location',{destination:tr(propertyLocationName(property.destination))})+'\n'+tr('projects.enquiry.subject',{project:property.project||tr(property.title)}):'')+(property.selectedVariant?'\n'+tr(property.projectProgramme?'projects.enquiry.typology':'Lot sélectionné : {lot}',{lot:tr(property.selectedVariant.label)}):'')+(property.variantPricing?'\n'+variantPriceMessage(property):'');
+ return message+(property.projectProgramme?'\n'+tr('projects.enquiry.location',{destination:tr(property.enquiryLocation||propertyLocationName(property.destination))})+'\n'+tr('projects.enquiry.subject',{project:property.project||tr(property.title)}):'')+(property.selectedVariant||property.enquiryType?'\n'+tr(property.projectProgramme?'projects.enquiry.typology':'Lot sélectionné : {lot}',{lot:selectedTypologyLabel(property)}):'')+(property.variantPricing?'\n'+variantPriceMessage(property):'')+(property.enquiryPrompt?'\n'+tr(property.enquiryPrompt):'');
 }
 
 // Ne jamais traduire le nom, les coordonnées ou le texte saisis par le visiteur.
@@ -27,7 +27,7 @@ export function contactMessage(summary){
   if(summary.property.url){
    lines.push(tr('Bien : {title}',{title:tr(summary.property.title)}));
    if(summary.property.reference)lines.push(tr('Référence : {reference}',{reference:summary.property.reference}));
-   if(summary.property.selectedVariant)lines.push(tr(summary.property.projectProgramme?'projects.enquiry.typology':'Lot sélectionné : {lot}',{lot:tr(summary.property.selectedVariant.label)}));
+   if(summary.property.selectedVariant)lines.push(tr(summary.property.projectProgramme?'projects.enquiry.typology':'Lot sélectionné : {lot}',{lot:selectedTypologyLabel(summary.property)}));
    if(summary.property.variantPricing)lines.push(variantPriceMessage(summary.property));
    lines.push(tr('Fiche : {link}',{link:summary.property.url}));
   }else lines.push(tr('Bien : {title} / {reference}',{title:tr(summary.property.title),reference:summary.property.id}));

@@ -2,6 +2,9 @@ import {categories,categoriesForDestination} from './services.js';
 export {categories,categoriesForDestination} from './services.js';
 import {additionalEmirates} from './property-locations.js';
 import {newProjects} from './new-projects.js';
+import {ritajOffers} from './ritaj-offers.js';
+import {tiffanyOffer} from './tiffany-offer.js';
+import {atlasViewOffers} from './atlas-view-offers.js';
 import propertyEnrichmentMedia from './property-enrichment-media.json' with {type:'json'};
 
 export const images = {
@@ -1730,6 +1733,9 @@ properties.unshift({
 });
 // Sources historiques conservées ; seuls les biens explicitement réels sont publics.
 properties.push(...newProjects);
+properties.push(...ritajOffers);
+properties.push(tiffanyOffer);
+properties.push(...atlasViewOffers);
 export const propertyDestinations={...destinations,...additionalEmirates};
 export const publicProperties=properties.filter(isPublicProperty);
 // Choix éditorial équilibré, sans classement de popularité ni modification des offres.

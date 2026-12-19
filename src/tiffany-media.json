@@ -1,0 +1,24 @@
+[
+  {
+    "src": "/assets/properties/tiffany-luxury-living/tiffany-exterior-corner-989.webp",
+    "srcSet": "/assets/properties/tiffany-luxury-living/tiffany-exterior-corner-480.webp 480w, /assets/properties/tiffany-luxury-living/tiffany-exterior-corner-768.webp 768w, /assets/properties/tiffany-luxury-living/tiffany-exterior-corner-989.webp 989w",
+    "width": 989,
+    "height": 556,
+    "alt": "tiffany.media.corner",
+    "kind": "render",
+    "position": "50% 55%",
+    "cardPosition": "50% 55%",
+    "cardPositionMobile": "50% 55%"
+  },
+  {
+    "src": "/assets/properties/tiffany-luxury-living/tiffany-exterior-frontage-988.webp",
+    "srcSet": "/assets/properties/tiffany-luxury-living/tiffany-exterior-frontage-480.webp 480w, /assets/properties/tiffany-luxury-living/tiffany-exterior-frontage-768.webp 768w, /assets/properties/tiffany-luxury-living/tiffany-exterior-frontage-988.webp 988w",
+    "width": 988,
+    "height": 556,
+    "alt": "tiffany.media.frontage",
+    "kind": "render",
+    "position": "50% 55%",
+    "cardPosition": "50% 55%",
+    "cardPositionMobile": "50% 55%"
+  }
+]

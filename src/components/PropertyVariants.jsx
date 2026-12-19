@@ -16,7 +16,7 @@ export function PropertyVariants({property}){
  const variants=property.variants;
  if(!variants?.rows?.length)return null;
  return <section className="property-variants" aria-label={tr('Lots et types de biens')}>
-  {property.paymentModes&&<div className="form-row"><label>{tr('nov18.azure.paymentMode')}<select value={property.selectedPaymentMode?.id||property.defaultPaymentMode} onChange={event=>navigate(propertyPath({...property,selectedPaymentMode:property.paymentModes.find(mode=>mode.id===event.target.value)}))}>{property.paymentModes.map(mode=><option key={mode.id} value={mode.id}>{tr(mode.label)}</option>)}</select></label></div>}
+  {property.paymentModes?.length>1&&<div className="form-row"><label>{tr('nov18.azure.paymentMode')}<select value={property.selectedPaymentMode?.id||property.defaultPaymentMode} onChange={event=>navigate(propertyPath({...property,selectedPaymentMode:property.paymentModes.find(mode=>mode.id===event.target.value)}))}>{property.paymentModes.map(mode=><option key={mode.id} value={mode.id}>{tr(mode.label)}</option>)}</select></label></div>}
   <div className="property-variants-scroll" role="region" tabIndex={0} aria-label={tr('Lots et types de biens')}>
    <table>
     <caption>{tr('Lots et types de biens')}</caption>

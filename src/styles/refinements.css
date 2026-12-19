@@ -801,3 +801,10 @@ h1, h2, h3 { overflow-wrap: break-word; }
 .property-card .property-price-content--inline > .price-prefix { margin: 0; }
 .property-card .property-price-content--inline > .price-conditions,
 .property-card .property-price-content--inline > .rental-rate-note { flex-basis: 100%; }
+
+/* Preserve the complete vertical Ritaj presentation in the shared player. */
+.property-video--portrait { display: flex; justify-content: center; }
+.property-video--portrait video { width: min(100%, 427.5px, calc(75svh * .5625)); max-width: 100%; height: auto; object-fit: contain; }
+
+/* Two distinct photos share the existing gallery without an empty third slot. */
+.detail-gallery--two > div { grid-template-rows: minmax(0, 1fr); }

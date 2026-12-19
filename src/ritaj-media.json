@@ -1,0 +1,77 @@
+{
+  "exterior": {
+    "src": "/assets/properties/residence-ritaj/exterior-corner-1600.webp",
+    "srcSet": "/assets/properties/residence-ritaj/exterior-corner-480.webp 480w, /assets/properties/residence-ritaj/exterior-corner-960.webp 960w, /assets/properties/residence-ritaj/exterior-corner-1600.webp 1600w",
+    "width": 1600,
+    "height": 1200,
+    "alt": "ritaj.media.exterior",
+    "kind": "render",
+    "position": "50% 50%",
+    "cardPosition": "50% 55%",
+    "cardPositionMobile": "50% 55%"
+  },
+  "commercial": {
+    "src": "/assets/properties/residence-ritaj/commercial-frontage-1600.webp",
+    "srcSet": "/assets/properties/residence-ritaj/commercial-frontage-480.webp 480w, /assets/properties/residence-ritaj/commercial-frontage-960.webp 960w, /assets/properties/residence-ritaj/commercial-frontage-1600.webp 1600w",
+    "width": 1600,
+    "height": 1023,
+    "alt": "ritaj.media.commercial",
+    "kind": "render",
+    "position": "50% 50%",
+    "cardPosition": "50% 55%",
+    "cardPositionMobile": "50% 55%"
+  },
+  "rooftop": {
+    "src": "/assets/properties/residence-ritaj/rooftop-1600.webp",
+    "srcSet": "/assets/properties/residence-ritaj/rooftop-480.webp 480w, /assets/properties/residence-ritaj/rooftop-960.webp 960w, /assets/properties/residence-ritaj/rooftop-1600.webp 1600w",
+    "width": 1600,
+    "height": 1968,
+    "alt": "ritaj.media.rooftop",
+    "kind": "render",
+    "position": "50% 50%",
+    "cardPosition": "50% 55%",
+    "cardPositionMobile": "50% 55%"
+  },
+  "living": {
+    "src": "/assets/properties/residence-ritaj/living-room-1600.webp",
+    "srcSet": "/assets/properties/residence-ritaj/living-room-480.webp 480w, /assets/properties/residence-ritaj/living-room-960.webp 960w, /assets/properties/residence-ritaj/living-room-1600.webp 1600w",
+    "width": 1600,
+    "height": 1067,
+    "alt": "ritaj.media.living",
+    "kind": "photo",
+    "position": "50% 50%",
+    "cardPosition": "50% 55%",
+    "cardPositionMobile": "50% 55%"
+  },
+  "kitchen": {
+    "src": "/assets/properties/residence-ritaj/fitted-kitchen-1600.webp",
+    "srcSet": "/assets/properties/residence-ritaj/fitted-kitchen-480.webp 480w, /assets/properties/residence-ritaj/fitted-kitchen-960.webp 960w, /assets/properties/residence-ritaj/fitted-kitchen-1600.webp 1600w",
+    "width": 1600,
+    "height": 1067,
+    "alt": "ritaj.media.kitchen",
+    "kind": "photo",
+    "position": "50% 50%",
+    "cardPosition": "50% 55%",
+    "cardPositionMobile": "50% 55%"
+  },
+  "wardrobes": {
+    "src": "/assets/properties/residence-ritaj/wardrobes-1600.webp",
+    "srcSet": "/assets/properties/residence-ritaj/wardrobes-480.webp 480w, /assets/properties/residence-ritaj/wardrobes-960.webp 960w, /assets/properties/residence-ritaj/wardrobes-1600.webp 1600w",
+    "width": 1600,
+    "height": 1067,
+    "alt": "ritaj.media.wardrobes",
+    "kind": "photo",
+    "position": "50% 50%",
+    "cardPosition": "50% 55%",
+    "cardPositionMobile": "50% 55%"
+  },
+  "night": {
+    "src": "/assets/properties/residence-ritaj/exterior-night-1600.webp",
+    "srcSet": "/assets/properties/residence-ritaj/exterior-night-480.webp 480w, /assets/properties/residence-ritaj/exterior-night-960.webp 960w, /assets/properties/residence-ritaj/exterior-night-1600.webp 1600w",
+    "width": 1600,
+    "height": 1200,
+    "alt": "ritaj.media.night",
+    "kind": "render",
+    "position": "50% 60%"
+  }
+}

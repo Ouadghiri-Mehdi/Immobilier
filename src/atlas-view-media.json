@@ -1,0 +1,123 @@
+{
+  "overview": {
+    "src": "/assets/properties/atlas-view-resort/overview-1138.webp",
+    "srcSet": "/assets/properties/atlas-view-resort/overview-480.webp 480w, /assets/properties/atlas-view-resort/overview-768.webp 768w, /assets/properties/atlas-view-resort/overview-1138.webp 1138w",
+    "width": 1138,
+    "height": 814,
+    "alt": "atlas.media.overview",
+    "kind": "render",
+    "position": "50% 50%",
+    "cardPosition": "50% 55%",
+    "cardPositionMobile": "50% 55%"
+  },
+  "apartment": {
+    "src": "/assets/properties/atlas-view-resort/apartment-1126.webp",
+    "srcSet": "/assets/properties/atlas-view-resort/apartment-480.webp 480w, /assets/properties/atlas-view-resort/apartment-768.webp 768w, /assets/properties/atlas-view-resort/apartment-1126.webp 1126w",
+    "width": 1126,
+    "height": 797,
+    "alt": "atlas.media.apartment",
+    "kind": "render",
+    "position": "50% 50%",
+    "cardPosition": "50% 55%",
+    "cardPositionMobile": "50% 55%"
+  },
+  "studio": {
+    "src": "/assets/properties/atlas-view-resort/studio-1126.webp",
+    "srcSet": "/assets/properties/atlas-view-resort/studio-480.webp 480w, /assets/properties/atlas-view-resort/studio-768.webp 768w, /assets/properties/atlas-view-resort/studio-1126.webp 1126w",
+    "width": 1126,
+    "height": 797,
+    "alt": "atlas.media.studio",
+    "kind": "render",
+    "position": "50% 50%",
+    "cardPosition": "50% 55%",
+    "cardPositionMobile": "50% 55%"
+  },
+  "duplex": {
+    "src": "/assets/properties/atlas-view-resort/duplex-1126.webp",
+    "srcSet": "/assets/properties/atlas-view-resort/duplex-480.webp 480w, /assets/properties/atlas-view-resort/duplex-768.webp 768w, /assets/properties/atlas-view-resort/duplex-1126.webp 1126w",
+    "width": 1126,
+    "height": 797,
+    "alt": "atlas.media.duplex",
+    "kind": "render",
+    "position": "50% 50%",
+    "cardPosition": "50% 55%",
+    "cardPositionMobile": "50% 55%"
+  },
+  "detached-villa": {
+    "src": "/assets/properties/atlas-view-resort/detached-villa-1126.webp",
+    "srcSet": "/assets/properties/atlas-view-resort/detached-villa-480.webp 480w, /assets/properties/atlas-view-resort/detached-villa-768.webp 768w, /assets/properties/atlas-view-resort/detached-villa-1126.webp 1126w",
+    "width": 1126,
+    "height": 797,
+    "alt": "atlas.media.detached-villa",
+    "kind": "render",
+    "position": "50% 50%",
+    "cardPosition": "50% 55%",
+    "cardPositionMobile": "50% 55%"
+  },
+  "semi-detached-villa": {
+    "src": "/assets/properties/atlas-view-resort/semi-detached-villa-1126.webp",
+    "srcSet": "/assets/properties/atlas-view-resort/semi-detached-villa-480.webp 480w, /assets/properties/atlas-view-resort/semi-detached-villa-768.webp 768w, /assets/properties/atlas-view-resort/semi-detached-villa-1126.webp 1126w",
+    "width": 1126,
+    "height": 797,
+    "alt": "atlas.media.semi-detached-villa",
+    "kind": "render",
+    "position": "50% 50%",
+    "cardPosition": "50% 55%",
+    "cardPositionMobile": "50% 55%"
+  },
+  "pool": {
+    "src": "/assets/properties/atlas-view-resort/pool-1126.webp",
+    "srcSet": "/assets/properties/atlas-view-resort/pool-480.webp 480w, /assets/properties/atlas-view-resort/pool-768.webp 768w, /assets/properties/atlas-view-resort/pool-1126.webp 1126w",
+    "width": 1126,
+    "height": 797,
+    "alt": "atlas.media.pool",
+    "kind": "render",
+    "position": "50% 50%",
+    "cardPosition": "50% 55%",
+    "cardPositionMobile": "50% 55%"
+  },
+  "padel": {
+    "src": "/assets/properties/atlas-view-resort/padel-1138.webp",
+    "srcSet": "/assets/properties/atlas-view-resort/padel-480.webp 480w, /assets/properties/atlas-view-resort/padel-768.webp 768w, /assets/properties/atlas-view-resort/padel-1138.webp 1138w",
+    "width": 1138,
+    "height": 815,
+    "alt": "atlas.media.padel",
+    "kind": "render",
+    "position": "50% 50%",
+    "cardPosition": "50% 55%",
+    "cardPositionMobile": "50% 55%"
+  },
+  "business-centre": {
+    "src": "/assets/properties/atlas-view-resort/business-centre-1126.webp",
+    "srcSet": "/assets/properties/atlas-view-resort/business-centre-480.webp 480w, /assets/properties/atlas-view-resort/business-centre-768.webp 768w, /assets/properties/atlas-view-resort/business-centre-1126.webp 1126w",
+    "width": 1126,
+    "height": 797,
+    "alt": "atlas.media.business-centre",
+    "kind": "render",
+    "position": "50% 50%",
+    "cardPosition": "50% 55%",
+    "cardPositionMobile": "50% 55%"
+  },
+  "shops-showrooms": {
+    "src": "/assets/properties/atlas-view-resort/shops-showrooms-1126.webp",
+    "srcSet": "/assets/properties/atlas-view-resort/shops-showrooms-480.webp 480w, /assets/properties/atlas-view-resort/shops-showrooms-768.webp 768w, /assets/properties/atlas-view-resort/shops-showrooms-1126.webp 1126w",
+    "width": 1126,
+    "height": 797,
+    "alt": "atlas.media.shops-showrooms",
+    "kind": "render",
+    "position": "50% 50%",
+    "cardPosition": "50% 55%",
+    "cardPositionMobile": "50% 55%"
+  },
+  "business-entrance": {
+    "src": "/assets/properties/atlas-view-resort/business-entrance-552.webp",
+    "srcSet": "/assets/properties/atlas-view-resort/business-entrance-480.webp 480w, /assets/properties/atlas-view-resort/business-entrance-552.webp 552w",
+    "width": 552,
+    "height": 766,
+    "alt": "atlas.media.business-entrance",
+    "kind": "render",
+    "position": "50% 50%",
+    "cardPosition": "50% 55%",
+    "cardPositionMobile": "50% 55%"
+  }
+}

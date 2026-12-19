@@ -37,8 +37,8 @@ function PropertyVideo({property}){
   document.addEventListener('visibilitychange',pauseWhenHidden);
   return()=>{observer?.disconnect();document.removeEventListener('visibilitychange',pauseWhenHidden);};
  },[property.video]);
- return <figure className="property-video">
-  <video ref={videoRef} src={property.video.src} poster={property.video.poster||property.photos[0]} controls autoPlay muted playsInline preload="metadata"
+ return <figure className={"property-video"+(property.video.fit==='contain'?" property-video--portrait":"")}>
+  <video ref={videoRef} src={property.video.src} poster={property.video.poster||property.photos[0]} controls autoPlay={property.video.autoPlay!==false} muted playsInline preload={property.video.preload||"metadata"}
    onPlay={event=>{if(property.video.pauseWhenHidden&&(!visible.current||document.hidden))event.currentTarget.pause();}}
    width={property.video.width} height={property.video.height} aria-label={tr(property.video.label||'Vidéo promotionnelle de {project}',{project:property.project||tr(property.title)})}/>
   {!property.videoWithGallery&&<figcaption><p>{tr(property.mediaNote)}</p>{property.mediaDiscrepancy&&<p className="property-media-discrepancy">{tr(property.mediaDiscrepancy)}</p>}</figcaption>}
