@@ -41,6 +41,8 @@ export function HomeLayout({children}) {
       </Reveal>
     </section>
 
+    <Partners/>
+
     <section className="section home-services" id="services-home">
       <SectionTitle {...services} italic={tr(services.emphasis)}/>
       <ServiceCards/>
@@ -52,7 +54,6 @@ export function HomeLayout({children}) {
       <DemoNote items={featuredProperties}/>
     </section>
     <Method/>
-    <Partners/>
     {tr(children)}
   </>;
 }

@@ -119,6 +119,9 @@ h1, h2, h3 { overflow-wrap: break-word; }
   .agency-story > div p, .values-section .value-grid p { font-size: 14px; }
 }
 .home-services { background: #eeeee6; }
+.home-agency + .partners-section { padding-block: clamp(36px, 4vw, 56px); }
+.home-agency + .partners-section .section-heading { margin-bottom: clamp(20px, 3vw, 32px); }
+.home-agency + .partners-section + .home-services { padding-top: clamp(36px, 4vw, 56px); }
 .intro-section { padding-top: var(--section-space); }
 .destination-card.warm .image-shade { background: linear-gradient(180deg, #392a1d55, transparent 40%, #3b2b1cdd); }
 .destination-card.cool .image-shade { background: linear-gradient(180deg, #19384166, transparent 40%, #142e3bdd); }
